@@ -1,0 +1,5 @@
+<div class="flex flex-3 gap-4 justify-center ">
+  @for (voiture of voitureList ; track voiture.id){
+    <app-voiture [voiture]="voiture"></app-voiture>
+  }
+</div>
